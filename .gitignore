@@ -1,0 +1,31 @@
+# Node
+node_modules/
+dist/
+.env
+
+# Java / Spring Boot
+target/
+*.log
+*.class
+*.jar
+*.war
+*.iml
+.idea/
+*.project
+*.classpath
+*.settings/
+HELP.md
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build outputs
+build/
+out/
+
+# VSCode
+.vscode/
+
+# Extension build (if you zip it later)
+EMAIL-WRITER-EXT/*.zip
